@@ -2,6 +2,22 @@
 
 Notable public changes to Haddonfield Atlas will be documented here.
 
+## v1.2.0 - The Escape Update - 2026-12-07
+
+### New
+- **Sewers on every map.** 20 possible sewer / storm drain escapes added across Haddonfield Heights, Town Center, Orange Grove Estates and East Haddonfield. Tower Farm already had them.
+- **23 more possible civilian escape car spawns** across all five maps.
+- Pin details show the location's description under its name, separate from your notes.
+
+### Changed
+- Escape positions updated for game patch 1.3.0 on all five maps. Two locations that were listed as "cellar or gate" are now storm cellars.
+- Edit, Move and Delete moved into the **•••** menu next to a pin's name. Pins that aren't placed yet show **Place**.
+- The Atlas always opens in the standard view. Illustrated view is still one tap away in Filters.
+- Gates, storm cellars, sewers and vehicles are listed first in Filters, and new visitors start with just those showing.
+
+### Compatibility
+- Personal discoveries, notes, edits, moved pins and backups carry over automatically. Positions you already marked as verified stay where you saw them.
+
 ## v1.1.0 - Tower Farm Update - 2026-10-31
 
 ### New

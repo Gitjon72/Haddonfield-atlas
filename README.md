@@ -40,7 +40,22 @@ All five maps are included:
 Pan and zoom through each map. Markers and building labels stay anchored to their locations at every zoom level. When space gets tight, labels shrink or hide instead of drifting away from their buildings.
 
 ### Escape locations
-Possible storm cellars (hatches), sewers / storm drains, escape gates and civilian escape car spawns are shown as separate categories, each with its own filter. Spawns are randomized, so these are **possible** locations — check the current match.
+Every map shows possible storm cellars (hatches), sewers / storm drains, escape gates and civilian escape car spawns as separate categories, each with its own filter. Escape positions are updated for game patch **1.3.0**.
+
+| Map | Sewers | Storm cellars | Escape cars | Gates |
+| --- | :---: | :---: | :---: | :---: |
+| Haddonfield Heights | 2 | 9 | 9 | 3 |
+| Haddonfield Town Center | 7 | 3 | 7 | 1 |
+| Orange Grove Estates | 6 | 4 | 11 | 3 |
+| East Haddonfield | 5 | 6 | 10 | 1 |
+| Tower Farm | 9 | 7 | 12 | — |
+
+Spawns are randomized, so these are **possible** locations across matches, not what's active in yours. Check the current match.
+
+<p align="center">
+  <img src="docs/images/screenshots/escapes.jpg" alt="Escape locations on Haddonfield Town Center" width="49%">
+  <img src="docs/images/screenshots/pin-menu.jpg" alt="Pin details with the Edit, Move and Delete menu" width="49%">
+</p>
 
 ### The real game grid
 Turn on the optional **A–G / 1–8 grid**. It's traced from the in-game paper map, so the squares match what your teammates see in-game.
@@ -54,13 +69,13 @@ Type a square such as **C6** into the search box and press Enter. The map jumps 
 </p>
 
 ### Illustrated view
-Switch any map to an **Illustrated** style from the Filters panel. It's the same map with the same buildings, outlines, markers and grid, just easier to read in daylight. The original dark view stays the default.
+Switch any map to an **Illustrated** style from the Filters panel. It's the same map with the same buildings, outlines, markers and grid, just easier to read in daylight. The Atlas always opens in the standard dark view.
 
 ### Search and filters
-Search streets, houses, items and locations, and filter what's on the map so you only see what you need.
+Search streets, houses, items and locations, and filter what's on the map so you only see what you need. Escape categories (gates, storm cellars, sewers and vehicles) are listed first in Filters.
 
 ### Personal discoveries
-Add your own discoveries. Personal markers can be named, categorized, positioned, edited, moved and given notes, so what you find is there next match.
+Add your own discoveries. Personal markers can be named, categorized, positioned and given notes, so what you find is there next match. Open any pin to see its description and your notes; **Edit**, **Move** and **Delete** are in the **•••** menu next to its name.
 
 ### Match Mode
 Built for the second or two you have during an active match. When Match Mode is on you can:
@@ -87,6 +102,7 @@ Your personal Atlas data is stored in your own browser. Nothing you add changes 
 
 Each version has its own release page with notes and artwork:
 
+- [v1.2.0 — The Escape Update](docs/releases/v1.2.0.md)
 - [v1.1.0 — Tower Farm Update](docs/releases/v1.1.0.md)
 - v1.0.0 — First release
 
@@ -94,7 +110,7 @@ See the [Changelog](CHANGELOG.md) for everything that changed.
 
 ## Map information and accuracy
 
-Haddonfield Atlas combines researched map information with player discoveries. Not every marker is a guaranteed spawn; some locations are approximate or vary between matches. Tower Farm escape positions come from community game-file data and are being confirmed in live matches.
+Haddonfield Atlas combines researched map information with player discoveries. Not every marker is a guaranteed spawn; some locations are approximate or vary between matches. Escape positions come from game-file data for patch 1.3.0 and are still being confirmed in live matches.
 
 Game updates, randomized elements and incomplete evidence can all affect accuracy. If something's wrong or missing, report it so it can be reviewed before the master Atlas changes.
 
